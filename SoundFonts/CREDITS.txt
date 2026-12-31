@@ -1,0 +1,7 @@
+Salamander Grand Piano by Alexander Holm (Yamaha C5)
+SF2 edition by FreePats, V3+2020-06-02
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html
+SF2 source: https://simplesoundbank.com/soundfonts/salamander-grand-piano/
+PianoFX splits the SoundFont at MIDI note 65 for sampler compatibility. The recordings are unchanged.
